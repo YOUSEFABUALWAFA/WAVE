@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="WAVE Smoking Awareness Campaign — Education, prevention, and support for a tobacco-free community."/>
+  <title data-en="Smoking Awareness — WAVE Campaign" data-ar="التوعية بالتدخين — حملة موجة">Smoking Awareness — WAVE Campaign</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&family=Noto+Kufi+Arabic:wght@300;400;500;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="cstyle.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVBAR (campaign variant)
+══════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">
+        <svg width="100" height="100" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <image href="logo.png" x="5" y="1" width="48" height="38" preserveAspectRatio="xMidYMid slice"/>
+        </svg>
+      </div>
+      <span class="logo-name" data-en="WAVE" data-ar="موجة">WAVE</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#c-about"     data-en="About"      data-ar="عن الحملة">About</a></li>
+      <li><a href="#c-dangers"   data-en="Dangers"    data-ar="المخاطر">Dangers</a></li>
+      <li><a href="#c-animation" data-en="Recovery"   data-ar="التعافي">Recovery</a></li>
+      <li><a href="#c-tips"      data-en="Tips"       data-ar="نصائح">Tips</a></li>
+      <li><a href="#c-stats"     data-en="Statistics" data-ar="إحصاءات">Statistics</a></li>
+      <li><a href="#c-faq"       data-en="FAQ"        data-ar="أسئلة">FAQ</a></li>
+    </ul>
+
+    <div class="nav-controls">
+      <a href="index.html" class="back-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        <span data-en="Back to WAVE" data-ar="العودة إلى موجة">Back to WAVE</span>
+      </a>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="lang-btn" id="langToggle">
+        <span class="lang-en">EN</span><span class="lang-div">|</span><span class="lang-ar">ع</span>
+      </button>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJRnNs9tLo3go56bFYkNcfJ6ycvBXp9-oEkcA9KCMF5umSlA/viewform?pli=1" class="nav-cta" data-en="Join" data-ar="انضم">Join</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#c-about"     data-en="About"      data-ar="عن الحملة">About</a></li>
+      <li><a href="#c-dangers"   data-en="Dangers"    data-ar="المخاطر">Dangers</a></li>
+      <li><a href="#c-animation" data-en="Recovery"   data-ar="التعافي">Recovery</a></li>
+      <li><a href="#c-tips"      data-en="Tips"       data-ar="نصائح">Tips</a></li>
+      <li><a href="#c-stats"     data-en="Statistics" data-ar="إحصاءات">Statistics</a></li>
+      <li><a href="#c-faq"       data-en="FAQ"        data-ar="أسئلة">FAQ</a></li>
+      <li><a href="index.html" style="color:var(--ocean);" data-en="← Back to WAVE" data-ar="← العودة إلى موجة">← Back to WAVE</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════
+     CAMPAIGN HERO
+══════════════════════════════════════ -->
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="c-about">
+  <div class="container">
+    <div class="about-layout">
+      <div class="about-text">
+        <p class="s-label reveal" data-en="About the Campaign" data-ar="عن الحملة">About the Campaign</p>
+        <h2 class="s-title reveal"
+            data-en="A National Commitment to Tobacco-Free Living"
+            data-ar="التزام وطني نحو حياة خالية من التبغ">
+          A National Commitment to Tobacco-Free Living
+        </h2>
+        <p class="s-body reveal"
+           data-en="This WAVE campaign is a public health initiative. It aims to reduce tobacco consumption across all age groups through evidence-based education, community engagement, and accessible cessation support."
+           data-ar="هذه حملة موجة مبادرة صحية عامة. تهدف إلى تقليل استهلاك التبغ في جميع الفئات العمرية من خلال التثقيف القائم على الأدلة ومشاركة المجتمع ودعم الإقلاع.">
+          This WAVE campaign is a public health initiative. It aims to reduce tobacco consumption across all age groups through evidence-based education, community engagement, and accessible cessation support.
+        </p>
+        <p class="s-body reveal"
+           data-en="Jordan ranks among the highest globally in smoking rates. This campaign is our collective response — grounded in science, driven by compassion, and committed to lasting change."
+           data-ar="يُصنَّف الأردن من بين الدول الأعلى عالمياً في معدلات التدخين. هذه الحملة هي استجابتنا الجماعية — مبنية على العلم، مدفوعة بالرحمة، وملتزمة بالتغيير الدائم.">
+          Jordan ranks among the highest globally in smoking rates. This campaign is our collective response — grounded in science, driven by compassion, and committed to lasting change.
+        </p>
+        <div class="about-pillars reveal">
+          <div class="pillar">
+            <div class="pillar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            <div>
+              <strong data-en="Evidence-Based" data-ar="مبني على الأدلة">Evidence-Based</strong>
+              <p data-en="All content reviewed by medical professionals aligned with WHO guidelines." data-ar="جميع المحتوى مراجَع من متخصصين طبيين ومتوافق مع إرشادات منظمة الصحة العالمية.">All content reviewed by medical professionals aligned with WHO guidelines.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div>
+              <strong data-en="Community-Led" data-ar="بقيادة المجتمع">Community-Led</strong>
+              <p data-en="Designed with communities — urban and rural, youth and elders alike." data-ar="صُمِّمت مع المجتمعات — الحضرية والريفية، الشباب والكبار.">Designed with communities — urban and rural, youth and elders alike.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div>
+              <strong data-en="Free & Confidential" data-ar="مجاني وسري">Free & Confidential</strong>
+              <p data-en="All cessation support services are free, accessible, and fully confidential." data-ar="جميع خدمات دعم الإقلاع مجانية وميسورة وسرية تماماً.">All cessation support services are free, accessible, and fully confidential.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual reveal-right">
+        <div class="about-card-stack">
+          <div class="about-card ac1">
+            <div class="ac-num">01</div>
+            <h3 data-en="Awareness" data-ar="التوعية">Awareness</h3>
+            <p data-en="Nationwide education across schools, universities, and workplaces." data-ar="توعية وطنية شاملة في المدارس والجامعات وأماكن العمل.">Nationwide education across schools, universities, and workplaces.</p>
+          </div>
+          <div class="about-card ac2">
+            <div class="ac-num">02</div>
+            <h3 data-en="Support" data-ar="الدعم">Support</h3>
+            <p data-en="Access to trained counselors, cessation clinics, and a 24/7 helpline." data-ar="الوصول إلى مرشدين مدرَّبين وعيادات إقلاع وخط مساعدة على مدار الساعة.">Access to trained counselors, cessation clinics, and a 24/7 helpline.</p>
+          </div>
+          <div class="about-card ac3">
+            <div class="ac-num">03</div>
+            <h3 data-en="Recovery" data-ar="التعافي">Recovery</h3>
+            <p data-en="Long-term follow-up programs to sustain quit success rates." data-ar="برامج متابعة طويلة الأمد للحفاظ على معدلات نجاح الإقلاع.">Long-term follow-up programs to sustain quit success rates.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     DANGERS
+══════════════════════════════════════ -->
+<section id="c-dangers" class="section-dark">
+  <div class="section-top-fade" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-header">
+      <p class="s-label reveal" data-en="Medical Evidence" data-ar="الأدلة الطبية">Medical Evidence</p>
+      <h2 class="s-title reveal" data-en="Tobacco Harms Far Beyond the Lungs" data-ar="التبغ يُسبب أضراراً تتجاوز الرئتين">Tobacco Harms Far Beyond the Lungs</h2>
+      <p class="s-sub reveal" style="color:rgba(255,255,255,0.55);max-width:580px;"
+         data-en="Tobacco smoke contains over 7,000 chemicals — at least 70 known carcinogens. The damage extends to nearly every organ system."
+         data-ar="يحتوي دخان التبغ على أكثر من 7,000 مادة كيميائية — 70 على الأقل مسرطنة. تمتد الأضرار إلى تقريباً كل جهاز عضوي.">
+        Tobacco smoke contains over 7,000 chemicals — at least 70 known carcinogens. The damage extends to nearly every organ system.
+      </p>
+    </div>
+    <div class="dangers-grid">
+      <div class="danger-card reveal d1">
+        <div class="danger-icon-wrap" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414a1 1 0 0 1 .293.707V19a2 2 0 0 1-2 2z"/></svg></div>
+        <h3 data-en="Pulmonary Disease" data-ar="أمراض الرئة">Pulmonary Disease</h3>
+        <p data-en="Smoking is the primary cause of lung cancer and COPD. It irreversibly damages alveoli, causing permanent reduction in respiratory capacity." data-ar="التدخين هو السبب الرئيسي لسرطان الرئة والـ COPD. يُلحق أضراراً لا رجعة فيها بالحويصلات الهوائية.">Smoking is the primary cause of lung cancer and COPD. It irreversibly damages alveoli, causing permanent reduction in respiratory capacity.</p>
+      </div>
+      <div class="danger-card reveal d2">
+        <div class="danger-icon-wrap" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <h3 data-en="Cardiovascular Disease" data-ar="أمراض القلب">Cardiovascular Disease</h3>
+        <p data-en="Nicotine and carbon monoxide accelerate arterial hardening. Smokers face 2–4× elevated risk of coronary artery disease and heart attack." data-ar="تُسرّع النيكوتين وأول أكسيد الكربون تصلّب الشرايين. يواجه المدخنون خطراً 2-4 مرات لأمراض الشرايين التاجية.">Nicotine and carbon monoxide accelerate arterial hardening. Smokers face 2–4× elevated risk of coronary artery disease and heart attack.</p>
+      </div>
+      <div class="danger-card reveal d3">
+        <div class="danger-icon-wrap" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
+        <h3 data-en="Cerebrovascular Stroke" data-ar="السكتة الدماغية">Cerebrovascular Stroke</h3>
+        <p data-en="Tobacco doubles stroke risk by constricting cerebral blood vessels and promoting plaque formation in the carotid arteries." data-ar="يضاعف التبغ خطر السكتة الدماغية بتضييق أوعية الدماغ وتعزيز تكوّن اللويحات في الشرايين السباتية.">Tobacco doubles stroke risk by constricting cerebral blood vessels and promoting plaque formation in the carotid arteries.</p>
+      </div>
+      <div class="danger-card reveal d4">
+        <div class="danger-icon-wrap" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+        <h3 data-en="Ocular Degeneration" data-ar="تنكس العين">Ocular Degeneration</h3>
+        <p data-en="Smokers are 4× more likely to develop macular degeneration — a leading cause of irreversible vision loss in adults." data-ar="المدخنون أكثر عرضةً 4 مرات للإصابة بالضمور البقعي — أحد الأسباب الرئيسية لفقدان البصر الدائم.">Smokers are 4× more likely to develop macular degeneration — a leading cause of irreversible vision loss in adults.</p>
+      </div>
+      <div class="danger-card reveal d2">
+        <div class="danger-icon-wrap" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+        <h3 data-en="Oral & Periodontal Disease" data-ar="أمراض الفم واللثة">Oral & Periodontal Disease</h3>
+        <p data-en="Tobacco significantly increases risk of oral cancers, periodontal disease, and tooth loss — often before any systemic symptoms appear." data-ar="يزيد التبغ من خطر سرطانات الفم وأمراض اللثة وفقدان الأسنان — غالباً قبل ظهور أي أعراض.">Tobacco significantly increases risk of oral cancers, periodontal disease, and tooth loss — often before any systemic symptoms appear.</p>
+      </div>
+      <div class="danger-card reveal d3">
+        <div class="danger-icon-wrap" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+        <h3 data-en="Secondhand Smoke" data-ar="الدخان السلبي">Secondhand Smoke</h3>
+        <p data-en="Passive exposure causes the same diseases in non-smokers. Children face increased risks of asthma, ear infections, and sudden infant death syndrome." data-ar="يُسبب التعرض السلبي نفس الأمراض. الأطفال أكثر عرضةً للربو والتهابات الأذن ومتلازمة الموت المفاجئ.">Passive exposure causes the same diseases in non-smokers. Children face increased risks of asthma, ear infections, and sudden infant death syndrome.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     LUNG ANIMATION
+══════════════════════════════════════ -->
+<section id="c-animation">
+  <div class="container">
+    <div class="section-header center">
+      <p class="s-label reveal" data-en="Interactive Science" data-ar="علم تفاعلي">Interactive Science</p>
+      <h2 class="s-title reveal" data-en="From Damage to Recovery" data-ar="من الضرر إلى التعافي">From Damage to Recovery</h2>
+      <p class="s-sub reveal"
+         data-en="Watch what happens to your lungs when you quit smoking — a journey supported by decades of medical research."
+         data-ar="شاهد ما يحدث لرئتيك عند الإقلاع عن التدخين — رحلة مدعومة بعقود من البحث الطبي.">
+        Watch what happens to your lungs when you quit smoking — a journey supported by decades of medical research.
+      </p>
+    </div>
+    <div class="lung-widget reveal">
+      <canvas id="lungCanvas" aria-label="Lung recovery animation" role="img"></canvas>
+      <div class="stage-info">
+        <div class="stage-label" id="stageLabel">Diseased lung — years of smoking damage</div>
+        <div class="stage-desc"  id="stageDesc">Tar deposits, inflammation, reduced circulation, and restricted airways characterise a smoker's lung.</div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-track" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="progress-steps">
+          <span class="progress-step active" id="step0" data-en="Diseased"    data-ar="مريضة">Diseased</span>
+          <span class="progress-step"        id="step1" data-en="Wave"        data-ar="الموجة">Wave</span>
+          <span class="progress-step"        id="step2" data-en="Healing"     data-ar="الشفاء">Healing</span>
+          <span class="progress-step"        id="step3" data-en="Healthy"     data-ar="صحية">Healthy</span>
+        </div>
+      </div>
+      <div class="anim-controls">
+        <button class="btn-primary" id="playBtn" onclick="startAnimation()" data-en="▶ Play Animation" data-ar="▶ تشغيل">▶ Play Animation</button>
+        <button class="btn-ghost"   onclick="resetAnimation()"              data-en="↺ Reset"          data-ar="↺ إعادة">↺ Reset</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TIPS
+══════════════════════════════════════ -->
+<section id="c-tips" class="section-sand">
+  <div class="container">
+    <div class="tips-layout">
+      <div class="tips-text">
+        <p class="s-label reveal" data-en="Clinical Guidance" data-ar="إرشادات سريرية">Clinical Guidance</p>
+        <h2 class="s-title reveal" data-en="Evidence-Based Steps to Quit" data-ar="خطوات مدعومة بالأدلة للإقلاع">Evidence-Based Steps to Quit</h2>
+        <p class="s-sub reveal" data-en="Adapted from clinical cessation guidelines endorsed by the WHO." data-ar="مستمدة من إرشادات الإقلاع السريرية المعتمدة من منظمة الصحة العالمية.">Adapted from clinical cessation guidelines endorsed by the WHO.</p>
+        <div class="tips-list">
+          <div class="tip-item reveal d1">
+            <div class="tip-num" aria-hidden="true">01</div>
+            <div>
+              <h4 data-en="Set a Firm Quit Date" data-ar="حدد تاريخاً قاطعاً للإقلاع">Set a Firm Quit Date</h4>
+              <p data-en="Choose a specific date within the next two weeks. Public commitment significantly improves cessation success rates." data-ar="اختر تاريخاً محدداً خلال الأسبوعين القادمين. الالتزام العلني يُحسّن معدلات نجاح الإقلاع بشكل ملحوظ.">Choose a specific date within the next two weeks. Public commitment significantly improves cessation success rates.</p>
+            </div>
+          </div>
+          <div class="tip-item reveal d2">
+            <div class="tip-num" aria-hidden="true">02</div>
+            <div>
+              <h4 data-en="Identify Your Triggers" data-ar="حدّد محفزاتك">Identify Your Triggers</h4>
+              <p data-en="Stress, social settings, and caffeine often trigger cravings. Mapping triggers allows you to build targeted coping strategies." data-ar="الإجهاد والبيئات الاجتماعية والكافيين غالباً ما تُحرّض على الرغبة في التدخين.">Stress, social settings, and caffeine often trigger cravings. Mapping triggers allows you to build targeted coping strategies.</p>
+            </div>
+          </div>
+          <div class="tip-item reveal d3">
+            <div class="tip-num" aria-hidden="true">03</div>
+            <div>
+              <h4 data-en="Replace the Ritual" data-ar="استبدل العادة">Replace the Ritual</h4>
+              <p data-en="Replace smoking with deep breathing, water, or a brief walk to interrupt the habit loop." data-ar="استبدل التدخين بالتنفس العميق أو شرب الماء أو المشي القصير.">Replace smoking with deep breathing, water, or a brief walk to interrupt the habit loop.</p>
+            </div>
+          </div>
+          <div class="tip-item reveal d1">
+            <div class="tip-num" aria-hidden="true">04</div>
+            <div>
+              <h4 data-en="Seek Professional Support" data-ar="اطلب دعماً مهنياً">Seek Professional Support</h4>
+              <p data-en="Behavioural counselling combined with pharmacotherapy doubles cessation success rates." data-ar="الإرشاد السلوكي مقروناً بالعلاج الدوائي يضاعف معدلات نجاح الإقلاع.">Behavioural counselling combined with pharmacotherapy doubles cessation success rates.</p>
+            </div>
+          </div>
+          <div class="tip-item reveal d2">
+            <div class="tip-num" aria-hidden="true">05</div>
+            <div>
+              <h4 data-en="Nicotine Replacement Therapy" data-ar="العلاج بالنيكوتين البديل">Nicotine Replacement Therapy</h4>
+              <p data-en="Patches, gum, lozenges, and prescription medications are clinically proven to reduce withdrawal severity." data-ar="اللصقات والعلك والأقراص والأدوية الموصوفة ثبتت سريرياً في تقليل شدة الانسحاب.">Patches, gum, lozenges, and prescription medications are clinically proven to reduce withdrawal severity.</p>
+            </div>
+          </div>
+          <div class="tip-item reveal d3">
+            <div class="tip-num" aria-hidden="true">06</div>
+            <div>
+              <h4 data-en="Track & Celebrate Progress" data-ar="تتبّع التقدم واحتفل به">Track & Celebrate Progress</h4>
+              <p data-en="Document milestones: 24 hours, 1 week, 1 month. Financial savings from quitting can be redirected to meaningful goals." data-ar="وثّق المعالم: 24 ساعة، أسبوع، شهر. يمكن إعادة توجيه المدخرات نحو أهداف ذات معنى.">Document milestones: 24 hours, 1 week, 1 month. Financial savings from quitting can be redirected to meaningful goals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tips-visual reveal-right" aria-hidden="true">
+        <div class="breath-orb">
+          <div class="orb-ring r1"></div><div class="orb-ring r2"></div><div class="orb-ring r3"></div>
+          <div class="orb-core">
+            <span class="orb-word" data-en="Breathe" data-ar="تنفّس">Breathe</span>
+            <span class="orb-sub" data-en="freely · deeply" data-ar="بحرية · بعمق">freely · deeply</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     STATS
+══════════════════════════════════════ -->
+<section id="c-stats" class="section-teal">
+  <div class="container">
+    <div class="section-header center">
+      <p class="s-label reveal" data-en="Global & Regional Data" data-ar="البيانات العالمية والإقليمية">Global & Regional Data</p>
+      <h2 class="s-title reveal" data-en="The Scale of the Crisis" data-ar="حجم الأزمة">The Scale of the Crisis</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card reveal d1">
+        <div class="stat-number"><span class="count-up" data-target="8" data-decimal="false">0</span><span class="stat-unit">M+</span></div>
+        <p class="stat-label" data-en="Tobacco-related deaths globally per year" data-ar="وفيات مرتبطة بالتبغ عالمياً سنوياً">Tobacco-related deaths globally per year</p>
+        <div class="stat-source" data-en="Source: WHO 2024" data-ar="المصدر: WHO 2024">Source: WHO 2024</div>
+      </div>
+      <div class="stat-card reveal d2">
+        <div class="stat-number"><span class="count-up" data-target="1.3" data-decimal="true">0</span><span class="stat-unit">B</span></div>
+        <p class="stat-label" data-en="Current tobacco users worldwide" data-ar="مستخدمو التبغ الحاليون عالمياً">Current tobacco users worldwide</p>
+        <div class="stat-source" data-en="Source: WHO 2024" data-ar="المصدر: WHO 2024">Source: WHO 2024</div>
+      </div>
+      <div class="stat-card reveal d3">
+        <div class="stat-number"><span class="count-up" data-target="36" data-decimal="false">0</span><span class="stat-unit">%</span></div>
+        <p class="stat-label" data-en="Adult male smoking prevalence in Jordan" data-ar="معدل التدخين بين الذكور البالغين في الأردن">Adult male smoking prevalence in Jordan</p>
+        <div class="stat-source" data-en="Source: MOH Jordan 2023" data-ar="المصدر: وزارة الصحة 2023">Source: MOH Jordan 2023</div>
+      </div>
+      <div class="stat-card reveal d4">
+        <div class="stat-number"><span class="count-up" data-target="90" data-decimal="false">0</span><span class="stat-unit">%</span></div>
+        <p class="stat-label" data-en="Of lung cancer cases attributable to smoking" data-ar="من حالات سرطان الرئة تُعزى للتدخين">Of lung cancer cases attributable to smoking</p>
+        <div class="stat-source" data-en="Source: IARC 2023" data-ar="المصدر: IARC 2023">Source: IARC 2023</div>
+      </div>
+    </div>
+    <div class="chart-wrap reveal">
+      <h3 class="chart-title" data-en="Recovery Timeline After Quitting" data-ar="الجدول الزمني للتعافي بعد الإقلاع">Recovery Timeline After Quitting</h3>
+      <p class="chart-sub" data-en="Your body begins healing within minutes of quitting." data-ar="يبدأ جسمك في التعافي في غضون دقائق من الإقلاع.">Your body begins healing within minutes of quitting.</p>
+      <div class="bar-row">
+        <div class="bar-meta"><span class="bar-label" data-en="20 min — Blood pressure & heart rate normalise" data-ar="20 دقيقة — تطبيع ضغط الدم ومعدل ضربات القلب">20 min — Blood pressure & heart rate normalise</span><span class="bar-tag bar-tag-fast" data-en="Immediate" data-ar="فوري">Immediate</span></div>
+        <div class="bar-track"><div class="bar-fill" data-width="98"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-meta"><span class="bar-label" data-en="12 hrs — Carbon monoxide returns to normal" data-ar="12 ساعة — عودة مستويات أول أكسيد الكربون للطبيعي">12 hrs — Carbon monoxide returns to normal</span><span class="bar-tag bar-tag-fast" data-en="Same Day" data-ar="نفس اليوم">Same Day</span></div>
+        <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-meta"><span class="bar-label" data-en="2 weeks — Circulation & lung function improve" data-ar="أسبوعان — تحسن الدورة الدموية ووظائف الرئة">2 weeks — Circulation & lung function improve</span><span class="bar-tag bar-tag-mid" data-en="2 Weeks" data-ar="أسبوعان">2 Weeks</span></div>
+        <div class="bar-track"><div class="bar-fill bar-coral" data-width="72"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-meta"><span class="bar-label" data-en="1 year — Heart disease risk reduced by 50%" data-ar="سنة — انخفاض خطر أمراض القلب بنسبة 50%">1 year — Heart disease risk reduced by 50%</span><span class="bar-tag bar-tag-mid" data-en="1 Year" data-ar="سنة واحدة">1 Year</span></div>
+        <div class="bar-track"><div class="bar-fill bar-coral" data-width="55"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-meta"><span class="bar-label" data-en="10 years — Lung cancer risk halved" data-ar="10 سنوات — انخفاض خطر سرطان الرئة إلى النصف">10 years — Lung cancer risk halved</span><span class="bar-tag bar-tag-long" data-en="10 Years" data-ar="10 سنوات">10 Years</span></div>
+        <div class="bar-track"><div class="bar-fill" data-width="40"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FAQ
+══════════════════════════════════════ -->
+<section id="c-faq">
+  <div class="container">
+    <div class="section-header center">
+      <p class="s-label reveal" data-en="Frequently Asked Questions" data-ar="أسئلة شائعة">Frequently Asked Questions</p>
+      <h2 class="s-title reveal" data-en="Your Questions, Answered" data-ar="إجابات على أسئلتك">Your Questions, Answered</h2>
+    </div>
+    <div class="faq-grid reveal">
+      <div class="faq-item" tabindex="0">
+        <div class="faq-q" data-en="Is nicotine addiction a medical condition?" data-ar="هل إدمان النيكوتين حالة طبية؟">Is nicotine addiction a medical condition?</div>
+        <div class="faq-a" data-en="Yes. Nicotine dependence is classified as a substance use disorder (ICD-11: 6C4A). It involves neurological changes in the brain's reward pathways and meets clinical criteria for a chronic relapsing condition. Medical treatment is available and effective." data-ar="نعم. يُصنَّف اعتماد النيكوتين على أنه اضطراب في استخدام المواد (ICD-11: 6C4A). ينطوي على تغييرات عصبية في مسارات المكافأة في الدماغ. العلاج الطبي متاح وفعّال.">Yes. Nicotine dependence is classified as a substance use disorder (ICD-11: 6C4A). It involves neurological changes in the brain's reward pathways and meets clinical criteria for a chronic relapsing condition. Medical treatment is available and effective.</div>
+      </div>
+      <div class="faq-item" tabindex="0">
+        <div class="faq-q" data-en="How long does nicotine withdrawal last?" data-ar="كم تستمر أعراض انسحاب النيكوتين؟">How long does nicotine withdrawal last?</div>
+        <div class="faq-a" data-en="Physical withdrawal peaks within 2–3 days and subsides in 2–4 weeks. Psychological cravings may persist for months but decrease significantly over time." data-ar="تبلغ أعراض الانسحاب الجسدي ذروتها في 2-3 أيام وتتراجع خلال 2-4 أسابيع. الرغبة النفسية قد تستمر لأشهر لكنها تتناقص مع الوقت.">Physical withdrawal peaks within 2–3 days and subsides in 2–4 weeks. Psychological cravings may persist for months but decrease significantly over time.</div>
+      </div>
+      <div class="faq-item" tabindex="0">
+        <div class="faq-q" data-en="Can my lungs recover after years of smoking?" data-ar="هل يمكن للرئتين أن تتعافيا بعد سنوات من التدخين؟">Can my lungs recover after years of smoking?</div>
+        <div class="faq-a" data-en="Partially, yes. Blood oxygen improves within hours, cilia regrow within weeks, and risk of lung cancer can be halved within 10 years of cessation." data-ar="جزئياً، نعم. يتحسن الأكسجين في الدم في غضون ساعات، وتنمو الأهداب خلال أسابيع، ويمكن أن ينخفض خطر سرطان الرئة إلى النصف في 10 سنوات من الإقلاع.">Partially, yes. Blood oxygen improves within hours, cilia regrow within weeks, and risk of lung cancer can be halved within 10 years of cessation.</div>
+      </div>
+      <div class="faq-item" tabindex="0">
+        <div class="faq-q" data-en="Are e-cigarettes a safe alternative?" data-ar="هل السجائر الإلكترونية بديل آمن؟">Are e-cigarettes a safe alternative?</div>
+        <div class="faq-a" data-en="No. E-cigarettes are not approved as cessation devices by any major health authority. They deliver addictive nicotine and may contain harmful chemicals. The WHO does not recommend them as a cessation tool." data-ar="لا. السجائر الإلكترونية غير معتمدة كأدوات إقلاع من أي سلطة صحية رئيسية. إنها تُوصّل نيكوتيناً مُسبِّباً للإدمان وقد تحتوي على مواد كيميائية ضارة.">No. E-cigarettes are not approved as cessation devices by any major health authority. They deliver addictive nicotine and may contain harmful chemicals. The WHO does not recommend them as a cessation tool.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CTA
+══════════════════════════════════════ -->
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner" style="grid-template-columns:2fr 1fr 1fr;">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:.8rem;">
+          <div class="logo-icon"><svg width="100" height="100" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <image href="logo.png" x="5" y="1" width="48" height="38" preserveAspectRatio="xMidYMid slice"/>
+            </svg></div>
+          <span class="logo-name" data-en="WAVE" data-ar="موجة">WAVE</span>
+        </div>
+        <p data-en="Smoking Awareness Campaign — A WAVE Initiative for Community Health." data-ar="حملة التوعية بالتدخين — مبادرة موجة للصحة المجتمعية.">Smoking Awareness Campaign — A WAVE Initiative for Community Health.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="Campaign" data-ar="الحملة">Campaign</h4>
+        <ul>
+          <li><a href="#c-about"     data-en="About"      data-ar="عن الحملة">About</a></li>
+          <li><a href="#c-dangers"   data-en="Dangers"    data-ar="المخاطر">Dangers</a></li>
+          <li><a href="#c-tips"      data-en="Tips"       data-ar="نصائح">Tips</a></li>
+          <li><a href="#c-stats"     data-en="Statistics" data-ar="إحصاءات">Statistics</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="WAVE" data-ar="موجة">WAVE</h4>
+        <ul>
+          <li><a href="index.html"   data-en="Back to WAVE"  data-ar="العودة لموجة">Back to WAVE</a></li>
+          <li><a href="index.html#campaigns" data-en="All Campaigns" data-ar="كل الحملات">All Campaigns</a></li>
+          <li><a href="index.html#team"      data-en="Our Team"     data-ar="فريقنا">Our Team</a></li>
+          <li><a href="https://www.instagram.com/wave.jor?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==  " target="_blank" data-en="Instagram" data-ar="انستجرام">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-en="© 2025 WAVE Initiative. Smoking Awareness Campaign. All rights reserved." data-ar="© 2026 مبادرة موجة. حملة التوعية بالتدخين. جميع الحقوق محفوظة.">© 2026 WAVE Initiative. Smoking Awareness Campaign. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="cscript.js"></script>
+</body>
+</html>

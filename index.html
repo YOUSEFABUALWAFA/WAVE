@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="WAVE — A youth-driven initiative creating impact through campaigns and community."/>
+  <title data-en="WAVE — Make Waves" data-ar="موجة — اصنع فارقاً">WAVE — Make Waves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&family=Noto+Kufi+Arabic:wght@300;400;500;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <div class="logo-icon">
+        <svg width="100" height="100" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <image href="logo.png" x="5" y="1" width="48" height="38" preserveAspectRatio="xMidYMid slice"/>
+        </svg>
+      </div>
+      <span class="logo-name" data-en="WAVE" data-ar="موجة">WAVE</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#about"     data-en="About"     data-ar="عنّا">About</a></li>
+      <li><a href="#vision"    data-en="Vision"    data-ar="رؤيتنا">Vision</a></li>
+      <li><a href="#campaigns" data-en="Campaigns" data-ar="حملاتنا">Campaigns</a></li>
+      <li><a href="#team"      data-en="Team"      data-ar="فريقنا">Team</a></li>
+    </ul>
+
+    <div class="nav-controls">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="lang-btn" id="langToggle">
+        <span class="lang-en">EN</span><span class="lang-div">|</span><span class="lang-ar">ع</span>
+      </button>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJRnNs9tLo3go56bFYkNcfJ6ycvBXp9-oEkcA9KCMF5umSlA/viewform?pli=1" target="_blank" rel="noopener" class="nav-cta" id="navJoinBtn"
+         data-en="Join Team" data-ar="انضم للفريق">Join Team</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#about"     data-en="About"     data-ar="عنّا">About</a></li>
+      <li><a href="#vision"    data-en="Vision"    data-ar="رؤيتنا">Vision</a></li>
+      <li><a href="#campaigns" data-en="Campaigns" data-ar="حملاتنا">Campaigns</a></li>
+      <li><a href="#team"      data-en="Team"      data-ar="فريقنا">Team</a></li>
+      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfJRnNs9tLo3go56bFYkNcfJ6ycvBXp9-oEkcA9KCMF5umSlA/viewform?pli=1" target="_blank" class="mob-cta"
+             data-en="Join Our Team" data-ar="انضم إلى فريقنا">Join Our Team</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero">
+  <!-- Animated canvas bg -->
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow reveal" data-en="Youth · Community · Impact" data-ar="شباب · مجتمع · تأثير">
+      Youth · Community · Impact
+    </div>
+
+    <h1 class="hero-title reveal">WAVE</h1>
+
+    <p class="hero-arabic reveal">انضم إلى فريقنا الآن</p>
+
+    <p class="hero-tagline reveal"
+       data-en="A movement built by the youth, for the community — creating change through awareness, action, and purpose."
+       data-ar="حركة بنتها الشباب، من أجل المجتمع — نصنع التغيير من خلال الوعي والفعل والهدف.">
+      A movement built by the youth, for the community — creating change through awareness, action, and purpose.
+    </p>
+
+    <div class="hero-actions reveal">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJRnNs9tLo3go56bFYkNcfJ6ycvBXp9-oEkcA9KCMF5umSlA/viewform?pli=1" target="_blank" rel="noopener"
+         class="btn-primary hero-join" id="heroJoinBtn"
+         data-en="Join Our Team →" data-ar="انضم إلى فريقنا ←">Join Our Team →</a>
+      <a href="#about" class="btn-ghost" data-en="Discover WAVE" data-ar="اكتشف موجة">Discover WAVE</a>
+    </div>
+  </div>
+
+ 
+
+  <div class="wave-svg" aria-hidden="true">
+    <svg viewBox="0 0 1440 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,80 C360,160 720,0 1080,80 C1260,120 1380,60 1440,80 L1440,160 L0,160 Z"
+            fill="var(--foam)" opacity="0.9"/>
+      <path d="M0,110 C280,50 560,140 840,90 C1020,55 1260,130 1440,100 L1440,160 L0,160 Z"
+            fill="var(--foam)"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="s-label reveal" data-en="Who We Are" data-ar="من نحن">Who We Are</p>
+        <h2 class="s-title reveal"
+            data-en="More Than a Campaign — A Movement"
+            data-ar="أكثر من حملة — نحن حركة">
+          More Than a Campaign — A Movement
+        </h2>
+        <p class="s-body reveal"
+           data-en="WAVE is a youth-driven initiative born from a belief that young people have the power to reshape communities. We are a collective of passionate individuals committed to creating meaningful awareness, fostering connection, and driving positive change across society."
+           data-ar="موجة مبادرة يقودها الشباب، وُلدت من إيمان بأن الشباب يملكون القدرة على إعادة تشكيل المجتمعات. نحن مجموعة من الأفراد المتحمسين الملتزمين بخلق وعي حقيقي، وتعزيز الروابط، وقيادة التغيير الإيجابي في المجتمع.">
+          WAVE is a youth-driven initiative born from a belief that young people have the power to reshape communities. We are a collective of passionate individuals committed to creating meaningful awareness, fostering connection, and driving positive change across society.
+        </p>
+        <p class="s-body reveal"
+           data-en="Through thoughtfully designed campaigns, community events, and collaborative storytelling, we bring important conversations to the forefront — one wave at a time."
+           data-ar="من خلال حملات مدروسة، وفعاليات مجتمعية، وسرد قصصي تشاركي، نجلب المحادثات المهمة إلى الواجهة — موجةً تلو الأخرى.">
+          Through thoughtfully designed campaigns, community events, and collaborative storytelling, we bring important conversations to the forefront — one wave at a time.
+        </p>
+
+        <div class="about-stats">
+          <div class="astat reveal d1">
+            <span class="astat-num">1+</span>
+            <span class="astat-label" data-en="Active Campaigns" data-ar="حملات نشطة">Active Campaigns</span>
+          </div>
+          <div class="astat reveal d2">
+            <span class="astat-num">10+</span>
+            <span class="astat-label" data-en="Team Members" data-ar="أعضاء الفريق">Team Members</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual reveal-right">
+        <div class="about-orb">
+          <div class="orb-layer l1"></div>
+          <div class="orb-layer l2"></div>
+          <div class="orb-layer l3"></div>
+          <div class="orb-center">
+            <svg width="100" height="100" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <image href="logo.png" x="5" y="1" width="30" height="40" preserveAspectRatio="xMidYMid slice"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about-pill-wrap">
+          <div class="about-pill p1" data-en="Awareness" data-ar="التوعية">Awareness</div>
+          <div class="about-pill p2" data-en="Community" data-ar="المجتمع">Community</div>
+          <div class="about-pill p3" data-en="Impact" data-ar="التأثير">Impact</div>
+          <div class="about-pill p4" data-en="Youth" data-ar="الشباب">Youth</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     VISION
+══════════════════════════════════════ -->
+<section id="vision" class="section-vision">
+  <div class="container">
+    <div class="vision-inner">
+      <p class="s-label reveal" data-en="Our Vision" data-ar="رؤيتنا">Our Vision</p>
+
+      <blockquote class="vision-quote reveal">
+        <span class="quote-mark" aria-hidden="true">"</span>
+        <p data-en="We envision a world where every young person has the clarity, courage, and community to stand up for what matters — where awareness becomes action, and action becomes lasting change."
+           data-ar="نتخيل عالماً يمتلك فيه كل شاب الوضوح والشجاعة والمجتمع ليقف أمام ما يهم — حيث يتحول الوعي إلى فعل، والفعل إلى تغيير دائم.">
+          We envision a world where every young person has the clarity, courage, and community to stand up for what matters — where awareness becomes action, and action becomes lasting change.
+        </p>
+      </blockquote>
+
+      <div class="vision-pillars">
+        <div class="vpillar reveal d1">
+          <div class="vpillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+          </div>
+          <h3 data-en="Reach Every Corner" data-ar="الوصول إلى كل زاوية">Reach Every Corner</h3>
+          <p data-en="Bringing meaningful conversations to communities regardless of geography or background." data-ar="إيصال المحادثات الهادفة إلى المجتمعات بغض النظر عن الموقع الجغرافي أو الخلفية.">Bringing meaningful conversations to communities regardless of geography or background.</p>
+        </div>
+        <div class="vpillar reveal d2">
+          <div class="vpillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 data-en="Empower the Youth" data-ar="تمكين الشباب">Empower the Youth</h3>
+          <p data-en="Giving young changemakers the platform, tools, and support to lead with confidence." data-ar="منح صانعي التغيير الشباب المنصة والأدوات والدعم اللازمة للقيادة بثقة.">Giving young changemakers the platform, tools, and support to lead with confidence.</p>
+        </div>
+        <div class="vpillar reveal d3">
+          <div class="vpillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </div>
+          <h3 data-en="Sustain Real Change" data-ar="تحقيق تغيير حقيقي ودائم">Sustain Real Change</h3>
+          <p data-en="Creating initiatives that go beyond the moment and build lasting social impact over time." data-ar="إنشاء مبادرات تتجاوز اللحظة وتبني تأثيراً اجتماعياً دائماً مع مرور الوقت.">Creating initiatives that go beyond the moment and build lasting social impact over time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CAMPAIGNS
+══════════════════════════════════════ -->
+<section id="campaigns">
+  <div class="container">
+    <div class="section-header center">
+      <p class="s-label reveal" data-en="Our Campaigns" data-ar="حملاتنا">Our Campaigns</p>
+      <h2 class="s-title reveal"
+          data-en="Where Our Wave Reaches"
+          data-ar="أين تصل موجتنا">
+        Where Our Wave Reaches
+      </h2>
+      <p class="s-sub reveal"
+         data-en="Each campaign is carefully crafted to address a meaningful issue — bringing awareness, education, and action to the community."
+         data-ar="كل حملة مصممة بعناية لمعالجة قضية هادفة — تجلب الوعي والتعليم والفعل إلى المجتمع.">
+        Each campaign is carefully crafted to address a meaningful issue — bringing awareness, education, and action to the community.
+      </p>
+    </div>
+
+    <div class="campaigns-grid">
+      <!-- Card 1 — ACTIVE -->
+      <a href="campaignsmoking.html" class="campaign-card active reveal d1" aria-label="Smoking Awareness Campaign">
+        <div class="cc-badge" data-en="Active" data-ar="نشطة">Active</div>
+        <div class="cc-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414a1 1 0 0 1 .293.707V19a2 2 0 0 1-2 2z"/>
+          </svg>
+        </div>
+        <h3 data-en="Smoking Awareness" data-ar="التوعية بالتدخين">Smoking Awareness</h3>
+        <p data-en="A comprehensive campaign educating communities on the health impacts of tobacco and supporting individuals on their journey to a smoke-free life." data-ar="حملة شاملة لتثقيف المجتمعات حول التأثيرات الصحية للتبغ ودعم الأفراد في رحلتهم نحو حياة خالية من التدخين.">A comprehensive campaign educating communities on the health impacts of tobacco and supporting individuals on their journey to a smoke-free life.</p>
+        <div class="cc-cta" data-en="View Campaign →" data-ar="عرض الحملة ←">View Campaign →</div>
+      </a>
+
+      <!-- Cards 2–4 — Coming Soon -->
+      <div class="campaign-card coming-soon reveal d2">
+        <div class="cs-overlay">
+          <div class="cs-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <span data-en="Coming Soon" data-ar="قريباً">Coming Soon</span>
+        </div>
+        <div class="cc-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 data-en="Health & Wellness" data-ar="الصحة والعافية">Health & Wellness</h3>
+        <p data-en="Our next campaign will address holistic community health — physical, mental, and social wellbeing for all ages." data-ar="ستتناول حملتنا القادمة الصحة المجتمعية الشاملة — الجسدية والنفسية والاجتماعية لجميع الأعمار.">Our next campaign will address holistic community health — physical, mental, and social wellbeing for all ages.</p>
+      </div>
+
+      <div class="campaign-card coming-soon reveal d3">
+        <div class="cs-overlay">
+          <div class="cs-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <span data-en="Coming Soon" data-ar="قريباً">Coming Soon</span>
+        </div>
+        <div class="cc-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3 data-en="Education Matters" data-ar="التعليم يهم">Education Matters</h3>
+        <p data-en="Championing access to quality education and raising awareness around the value of lifelong learning in every community." data-ar="المناصرة من أجل الوصول إلى التعليم الجيد ورفع الوعي حول قيمة التعلم مدى الحياة في كل مجتمع.">Championing access to quality education and raising awareness around the value of lifelong learning in every community.</p>
+      </div>
+
+      <div class="campaign-card coming-soon reveal d4">
+        <div class="cs-overlay">
+          <div class="cs-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <span data-en="Coming Soon" data-ar="قريباً">Coming Soon</span>
+        </div>
+        <div class="cc-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        </div>
+        <h3 data-en="Mental Health" data-ar="الصحة النفسية">Mental Health</h3>
+        <p data-en="Breaking the stigma around mental health — creating safe spaces for conversation, support, and healing within our communities." data-ar="كسر وصمة العار حول الصحة النفسية — خلق مساحات آمنة للحوار والدعم والشفاء داخل مجتمعاتنا.">Breaking the stigma around mental health — creating safe spaces for conversation, support, and healing within our communities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TEAM
+══════════════════════════════════════ -->
+<section id="team" class="section-team">
+  <div class="container">
+    <div class="section-header center">
+      <p class="s-label reveal" data-en="Our Team" data-ar="فريقنا">Our Team</p>
+      <h2 class="s-title reveal"
+          data-en="The People Behind the Wave"
+          data-ar="الأشخاص خلف الموجة">
+        The People Behind the Wave
+      </h2>
+      <p class="s-sub reveal"
+         data-en="A passionate group of young leaders dedicated to building a better tomorrow through action and community."
+         data-ar="مجموعة متحمسة من القادة الشباب المكرسين لبناء غد أفضل من خلال العمل والمجتمع.">
+        A passionate group of young leaders dedicated to building a better tomorrow through action and community.
+      </p>
+    </div>
+
+    <div class="team-grid">
+      <div class="team-card reveal d1">
+        <div class="team-img-wrap">
+          <div class="team-img-placeholder" aria-label="Team member photo placeholder">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4 class="team-name" data-en="Team Member" data-ar="عضو الفريق">Team Member</h4>
+          <p class="team-role" data-en="Role / Title" data-ar="الدور / المسمى الوظيفي">Role / Title</p>
+        </div>
+      </div>
+
+      <div class="team-card reveal d2">
+        <div class="team-img-wrap">
+          <div class="team-img-placeholder" aria-label="Team member photo placeholder">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4 class="team-name" data-en="Team Member" data-ar="عضو الفريق">Team Member</h4>
+          <p class="team-role" data-en="Role / Title" data-ar="الدور / المسمى الوظيفي">Role / Title</p>
+        </div>
+      </div>
+
+      <div class="team-card reveal d3">
+        <div class="team-img-wrap">
+          <div class="team-img-placeholder" aria-label="Team member photo placeholder">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4 class="team-name" data-en="Team Member" data-ar="عضو الفريق">Team Member</h4>
+          <p class="team-role" data-en="Role / Title" data-ar="الدور / المسمى الوظيفي">Role / Title</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-join reveal">
+      <p data-en="Want to be part of something meaningful?" data-ar="هل تريد أن تكون جزءاً من شيء ذي معنى؟">Want to be part of something meaningful?</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJRnNs9tLo3go56bFYkNcfJ6ycvBXp9-oEkcA9KCMF5umSlA/viewform?pli=1" target="_blank" rel="noopener" class="btn-primary"
+         data-en="Join Our Team →" data-ar="انضم إلى فريقنا ←">Join Our Team →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem;">
+          <div class="logo-icon">
+            <svg width="100" height="100" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <image href="logo.png" x="5" y="1" width="48" height="38" preserveAspectRatio="xMidYMid slice"/>
+            </svg>
+          </div>
+          <span class="logo-name" data-en="WAVE" data-ar="موجة">WAVE</span>
+        </div>
+        <p data-en="A youth-driven initiative creating meaningful impact through community awareness and action." data-ar="مبادرة يقودها الشباب تخلق تأثيراً هادفاً من خلال التوعية المجتمعية والفعل.">A youth-driven initiative creating meaningful impact through community awareness and action.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-en="Navigate" data-ar="التنقل">Navigate</h4>
+        <ul>
+          <li><a href="#about"     data-en="About"     data-ar="عنّا">About</a></li>
+          <li><a href="#vision"    data-en="Vision"    data-ar="رؤيتنا">Vision</a></li>
+          <li><a href="#campaigns" data-en="Campaigns" data-ar="حملاتنا">Campaigns</a></li>
+          <li><a href="#team"      data-en="Team"      data-ar="فريقنا">Team</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-en="Get Involved" data-ar="شارك معنا">Get Involved</h4>
+        <ul>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfJRnNs9tLo3go56bFYkNcfJ6ycvBXp9-oEkcA9KCMF5umSlA/viewform?pli=1" target="_blank" data-en="Join the Team" data-ar="انضم للفريق">Join the Team</a></li>
+          <li><a href="campaignsmoking.html" data-en="Smoking Campaign" data-ar="حملة التدخين">Smoking Campaign</a></li>
+          <li><a href="https://www.instagram.com/wave.jor?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==  " target="_blank" data-en="Instagram" data-ar="انستجرام">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p data-en="© 2025 WAVE Initiative. All rights reserved." data-ar="© 2026 مبادرة موجة. جميع الحقوق محفوظة.">© 2026 WAVE Initiative. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
